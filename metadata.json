@@ -1,0 +1,6 @@
+{
+  "name": "Rukn Chess",
+  "description": "Offline-first Android chess platform with a local bitboard engine, Elo-calibrated bots, tactical move classification, AI Coach, opening explorer, puzzles, and full game review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
